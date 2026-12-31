@@ -1,29 +1,37 @@
 {
   "adb": {
-    "calls": 67,
+    "calls": 68,
     "day": "2026-12-31",
     "day_start_calls_left": 158,
     "extras_day": "",
     "extras_today": 0,
     "last_headers": {
       "x-ratelimit-api-units-limit": "400",
-      "x-ratelimit-api-units-remaining": "332",
-      "x-ratelimit-api-units-reset": "1691630",
+      "x-ratelimit-api-units-remaining": "330",
+      "x-ratelimit-api-units-reset": "1671461",
       "x-ratelimit-rapid-free-plans-hard-limit-limit": "500000",
-      "x-ratelimit-rapid-free-plans-hard-limit-remaining": "499979",
-      "x-ratelimit-rapid-free-plans-hard-limit-reset": "1691630",
+      "x-ratelimit-rapid-free-plans-hard-limit-remaining": "499978",
+      "x-ratelimit-rapid-free-plans-hard-limit-reset": "1671461",
       "x-ratelimit-requests-limit": "1600",
-      "x-ratelimit-requests-remaining": "1566",
-      "x-ratelimit-requests-reset": "1691630"
+      "x-ratelimit-requests-remaining": "1565",
+      "x-ratelimit-requests-reset": "1671461"
     },
-    "last_poll": "2026-12-31T16:59:34+00:00",
+    "last_poll": "2026-12-31T22:35:43+00:00",
     "month": "2026-12",
-    "polls_today": 1,
-    "units": 68
+    "polls_today": 2,
+    "units": 70
   },
   "alerted": {},
   "ctl_since": "O3YBnU0MP6lK",
   "flights": {
+    "AAL1010|2027-01-01|A": {
+      "alerted_reg": null,
+      "first_seen": "2026-12-31T22:35:43+00:00",
+      "had_reg_at_first_sight": true,
+      "livery": null,
+      "reg": "N9026C",
+      "sched_utc": "2027-01-01T06:16:00+00:00"
+    },
     "AAL1250|2026-12-31|D": {
       "alerted_reg": null,
       "first_seen": "2026-12-31T16:59:34+00:00",
@@ -37,8 +45,8 @@
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": true,
       "livery": null,
-      "reg": "N342SX",
-      "sched_utc": "2027-01-01T00:07:00+00:00"
+      "reg": "N301PA",
+      "sched_utc": "2026-12-31T23:56:00+00:00"
     },
     "AAL1329|2026-12-31|D": {
       "alerted_reg": null,
@@ -77,16 +85,16 @@
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
-      "reg": null,
+      "reg": "N778XF",
       "sched_utc": "2026-12-31T22:32:00+00:00"
     },
-    "AAL1926|2026-12-31|D": {
+    "AAL2043|2026-12-31|A": {
       "alerted_reg": null,
-      "first_seen": "2026-12-31T01:51:57+00:00",
+      "first_seen": "2026-12-31T22:35:43+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
       "reg": null,
-      "sched_utc": "2026-12-31T12:00:00+00:00"
+      "sched_utc": "2027-01-01T05:48:00+00:00"
     },
     "AAL2246|2026-12-31|A": {
       "alerted_reg": null,
@@ -95,14 +103,6 @@
       "livery": null,
       "reg": "N766US",
       "sched_utc": "2027-01-01T01:36:00+00:00"
-    },
-    "AAL2261|2026-12-31|D": {
-      "alerted_reg": null,
-      "first_seen": "2026-12-31T01:51:57+00:00",
-      "had_reg_at_first_sight": false,
-      "livery": null,
-      "reg": null,
-      "sched_utc": "2026-12-31T11:00:00+00:00"
     },
     "AAL2303|2026-12-31|D": {
       "alerted_reg": null,
@@ -125,16 +125,8 @@
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
-      "reg": null,
-      "sched_utc": "2027-01-01T01:21:00+00:00"
-    },
-    "AAL2981|2026-12-31|D": {
-      "alerted_reg": null,
-      "first_seen": "2026-12-31T01:51:57+00:00",
-      "had_reg_at_first_sight": false,
-      "livery": null,
-      "reg": null,
-      "sched_utc": "2026-12-31T11:03:00+00:00"
+      "reg": "N871NN",
+      "sched_utc": "2027-01-01T01:25:00+00:00"
     },
     "AAL322|2026-12-31|A": {
       "alerted_reg": null,
@@ -144,13 +136,13 @@
       "reg": null,
       "sched_utc": "2027-01-01T01:35:00+00:00"
     },
-    "AAL3473|2026-12-31|D": {
+    "AAL3497|2026-12-31|A": {
       "alerted_reg": null,
-      "first_seen": "2026-12-31T01:51:57+00:00",
+      "first_seen": "2026-12-31T22:35:43+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
       "reg": null,
-      "sched_utc": "2026-12-31T11:15:00+00:00"
+      "sched_utc": "2027-01-01T05:51:00+00:00"
     },
     "AAL3621|2026-12-31|A": {
       "alerted_reg": null,
@@ -208,14 +200,6 @@
       "reg": "N109HQ",
       "sched_utc": "2026-12-31T20:35:00+00:00"
     },
-    "AAL4912|2026-12-31|D": {
-      "alerted_reg": null,
-      "first_seen": "2026-12-31T01:51:57+00:00",
-      "had_reg_at_first_sight": false,
-      "livery": null,
-      "reg": null,
-      "sched_utc": "2026-12-31T12:01:00+00:00"
-    },
     "AAL5105|2026-12-31|A": {
       "alerted_reg": null,
       "first_seen": "2026-12-31T16:59:34+00:00",
@@ -253,16 +237,8 @@
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
-      "reg": null,
+      "reg": "N616NN",
       "sched_utc": "2026-12-31T22:46:00+00:00"
-    },
-    "AAL5308|2026-12-31|D": {
-      "alerted_reg": null,
-      "first_seen": "2026-12-31T01:51:57+00:00",
-      "had_reg_at_first_sight": false,
-      "livery": null,
-      "reg": null,
-      "sched_utc": "2026-12-31T12:12:00+00:00"
     },
     "AAL5332|2026-12-31|A": {
       "alerted_reg": null,
@@ -272,13 +248,13 @@
       "reg": null,
       "sched_utc": "2026-12-31T21:04:00+00:00"
     },
-    "AAL5464|2026-12-31|D": {
+    "AAL5536|2026-12-31|A": {
       "alerted_reg": null,
-      "first_seen": "2026-12-31T01:51:57+00:00",
+      "first_seen": "2026-12-31T22:35:43+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
       "reg": null,
-      "sched_utc": "2026-12-31T13:03:00+00:00"
+      "sched_utc": "2027-01-01T04:36:00+00:00"
     },
     "AAL6502|2026-12-31|A": {
       "alerted_reg": null,
@@ -293,24 +269,32 @@
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": true,
       "livery": null,
-      "reg": "N958AK",
-      "sched_utc": "2026-12-31T21:52:00+00:00"
+      "reg": "N973AK",
+      "sched_utc": "2026-12-31T22:22:00+00:00"
     },
     "ASA1578|2026-12-31|D": {
       "alerted_reg": null,
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
-      "reg": null,
-      "sched_utc": "2026-12-31T22:32:00+00:00"
+      "reg": "N973AK",
+      "sched_utc": "2026-12-31T23:18:00+00:00"
     },
-    "ASA615|2026-12-31|D": {
+    "ASA647|2026-12-31|A": {
       "alerted_reg": null,
-      "first_seen": "2026-12-31T01:51:57+00:00",
+      "first_seen": "2026-12-31T22:35:43+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
       "reg": null,
-      "sched_utc": "2026-12-31T12:00:00+00:00"
+      "sched_utc": "2027-01-01T05:43:00+00:00"
+    },
+    "ASH4045|2026-12-31|D": {
+      "alerted_reg": null,
+      "first_seen": "2026-12-31T22:35:43+00:00",
+      "had_reg_at_first_sight": true,
+      "livery": null,
+      "reg": "N85320",
+      "sched_utc": "2026-12-31T23:59:00+00:00"
     },
     "DAL1102|2026-12-31|A": {
       "alerted_reg": null,
@@ -341,7 +325,7 @@
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
-      "reg": null,
+      "reg": "N998AT",
       "sched_utc": "2026-12-31T22:49:00+00:00"
     },
     "DAL1393|2026-12-31|A": {
@@ -349,8 +333,8 @@
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
-      "reg": null,
-      "sched_utc": "2027-01-01T00:13:00+00:00"
+      "reg": "N959AT",
+      "sched_utc": "2027-01-01T00:16:00+00:00"
     },
     "DAL1400|2026-12-31|A": {
       "alerted_reg": null,
@@ -368,22 +352,6 @@
       "reg": "N915AT",
       "sched_utc": "2026-12-31T18:00:00+00:00"
     },
-    "DAL1524|2026-12-31|D": {
-      "alerted_reg": null,
-      "first_seen": "2026-12-31T01:51:57+00:00",
-      "had_reg_at_first_sight": false,
-      "livery": null,
-      "reg": null,
-      "sched_utc": "2026-12-31T12:00:00+00:00"
-    },
-    "DAL1597|2026-12-31|D": {
-      "alerted_reg": null,
-      "first_seen": "2026-12-31T01:51:57+00:00",
-      "had_reg_at_first_sight": false,
-      "livery": null,
-      "reg": null,
-      "sched_utc": "2026-12-31T12:30:00+00:00"
-    },
     "DAL1609|2026-12-31|A": {
       "alerted_reg": null,
       "first_seen": "2026-12-31T16:59:34+00:00",
@@ -391,14 +359,6 @@
       "livery": null,
       "reg": "N114DU",
       "sched_utc": "2027-01-01T03:27:00+00:00"
-    },
-    "DAL2363|2026-12-31|D": {
-      "alerted_reg": null,
-      "first_seen": "2026-12-31T01:51:57+00:00",
-      "had_reg_at_first_sight": false,
-      "livery": null,
-      "reg": null,
-      "sched_utc": "2026-12-31T13:05:00+00:00"
     },
     "DAL2373|2026-12-31|A": {
       "alerted_reg": null,
@@ -480,20 +440,12 @@
       "reg": null,
       "sched_utc": "2027-01-01T02:43:00+00:00"
     },
-    "DAL5179|2026-12-31|D": {
-      "alerted_reg": null,
-      "first_seen": "2026-12-31T01:51:57+00:00",
-      "had_reg_at_first_sight": false,
-      "livery": null,
-      "reg": null,
-      "sched_utc": "2026-12-31T12:20:00+00:00"
-    },
     "DAL5794|2026-12-31|A": {
       "alerted_reg": null,
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
-      "reg": null,
+      "reg": "N230JQ",
       "sched_utc": "2026-12-31T23:24:00+00:00"
     },
     "DAL5836|2026-12-31|A": {
@@ -528,6 +480,14 @@
       "reg": null,
       "sched_utc": "2026-12-31T20:10:00+00:00"
     },
+    "FFT2635|2027-01-01|A": {
+      "alerted_reg": null,
+      "first_seen": "2026-12-31T22:35:43+00:00",
+      "had_reg_at_first_sight": false,
+      "livery": null,
+      "reg": null,
+      "sched_utc": "2027-01-01T06:41:00+00:00"
+    },
     "FFT2636|2026-12-31|D": {
       "alerted_reg": null,
       "first_seen": "2026-12-31T16:59:34+00:00",
@@ -549,16 +509,8 @@
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
-      "reg": null,
-      "sched_utc": "2026-12-31T22:18:00+00:00"
-    },
-    "FFT86|2026-12-31|D": {
-      "alerted_reg": null,
-      "first_seen": "2026-12-31T01:51:57+00:00",
-      "had_reg_at_first_sight": false,
-      "livery": null,
-      "reg": null,
-      "sched_utc": "2026-12-31T12:00:00+00:00"
+      "reg": "N641FR",
+      "sched_utc": "2026-12-31T22:32:00+00:00"
     },
     "FFT87|2026-12-31|A": {
       "alerted_reg": null,
@@ -576,13 +528,29 @@
       "reg": "N101KF",
       "sched_utc": "2026-12-31T22:50:00+00:00"
     },
+    "SKQ22|2026-12-31|A": {
+      "alerted_reg": null,
+      "first_seen": "2026-12-31T22:35:43+00:00",
+      "had_reg_at_first_sight": true,
+      "livery": null,
+      "reg": "N343LH",
+      "sched_utc": "2027-01-01T05:42:00+00:00"
+    },
+    "SKQ22|2027-01-01|D": {
+      "alerted_reg": null,
+      "first_seen": "2026-12-31T22:35:43+00:00",
+      "had_reg_at_first_sight": true,
+      "livery": null,
+      "reg": "N343LH",
+      "sched_utc": "2027-01-01T06:30:00+00:00"
+    },
     "SWA1087|2026-12-31|A": {
       "alerted_reg": null,
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
-      "reg": null,
-      "sched_utc": "2026-12-31T23:25:00+00:00"
+      "reg": "N7704B",
+      "sched_utc": "2026-12-31T23:04:00+00:00"
     },
     "SWA1089|2026-12-31|A": {
       "alerted_reg": null,
@@ -598,30 +566,30 @@
       "had_reg_at_first_sight": false,
       "livery": null,
       "reg": null,
-      "sched_utc": "2027-01-01T01:24:00+00:00"
+      "sched_utc": "2027-01-01T02:26:00+00:00"
     },
     "SWA1111|2026-12-31|A": {
       "alerted_reg": null,
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
-      "reg": null,
-      "sched_utc": "2027-01-01T01:25:00+00:00"
+      "reg": "N448WN",
+      "sched_utc": "2027-01-01T00:54:00+00:00"
     },
-    "SWA1281|2026-12-31|A": {
+    "SWA1233|2026-12-31|A": {
       "alerted_reg": null,
-      "first_seen": "2026-12-31T01:51:57+00:00",
+      "first_seen": "2026-12-31T22:35:43+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
       "reg": null,
-      "sched_utc": "2026-12-31T12:30:00+00:00"
+      "sched_utc": "2027-01-01T05:34:00+00:00"
     },
     "SWA1282|2026-12-31|A": {
       "alerted_reg": null,
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
-      "reg": null,
+      "reg": "N8317M",
       "sched_utc": "2027-01-01T01:19:00+00:00"
     },
     "SWA1326|2026-12-31|A": {
@@ -629,8 +597,8 @@
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
-      "reg": null,
-      "sched_utc": "2026-12-31T23:30:00+00:00"
+      "reg": "N8953Q",
+      "sched_utc": "2026-12-31T23:33:00+00:00"
     },
     "SWA1390|2026-12-31|A": {
       "alerted_reg": null,
@@ -653,24 +621,16 @@
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
-      "reg": null,
+      "reg": "N8775Q",
       "sched_utc": "2026-12-31T23:00:00+00:00"
-    },
-    "SWA143|2026-12-31|D": {
-      "alerted_reg": null,
-      "first_seen": "2026-12-31T01:51:57+00:00",
-      "had_reg_at_first_sight": false,
-      "livery": null,
-      "reg": null,
-      "sched_utc": "2026-12-31T12:25:00+00:00"
     },
     "SWA1459|2026-12-31|A": {
       "alerted_reg": null,
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
-      "reg": null,
-      "sched_utc": "2027-01-01T01:24:00+00:00"
+      "reg": "N8882Q",
+      "sched_utc": "2027-01-01T01:26:00+00:00"
     },
     "SWA1472|2026-12-31|A": {
       "alerted_reg": null,
@@ -693,7 +653,7 @@
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
-      "reg": null,
+      "reg": "N9040W",
       "sched_utc": "2027-01-01T02:24:00+00:00"
     },
     "SWA1679|2026-12-31|A": {
@@ -704,21 +664,13 @@
       "reg": "N8745K",
       "sched_utc": "2026-12-31T19:39:00+00:00"
     },
-    "SWA168|2026-12-31|D": {
-      "alerted_reg": null,
-      "first_seen": "2026-12-31T01:51:57+00:00",
-      "had_reg_at_first_sight": false,
-      "livery": null,
-      "reg": null,
-      "sched_utc": "2026-12-31T11:35:00+00:00"
-    },
     "SWA1758|2026-12-31|A": {
       "alerted_reg": null,
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
       "reg": null,
-      "sched_utc": "2027-01-01T04:04:00+00:00"
+      "sched_utc": "2027-01-01T04:14:00+00:00"
     },
     "SWA1769|2026-12-31|D": {
       "alerted_reg": null,
@@ -757,8 +709,8 @@
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
-      "reg": null,
-      "sched_utc": "2027-01-01T01:44:00+00:00"
+      "reg": "N8607M",
+      "sched_utc": "2027-01-01T02:08:00+00:00"
     },
     "SWA1844|2026-12-31|A": {
       "alerted_reg": null,
@@ -766,14 +718,14 @@
       "had_reg_at_first_sight": false,
       "livery": null,
       "reg": null,
-      "sched_utc": "2027-01-01T03:04:00+00:00"
+      "sched_utc": "2027-01-01T03:05:00+00:00"
     },
     "SWA1851|2026-12-31|D": {
       "alerted_reg": null,
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
-      "reg": null,
+      "reg": "N7827A",
       "sched_utc": "2027-01-01T00:25:00+00:00"
     },
     "SWA186|2026-12-31|A": {
@@ -781,23 +733,15 @@
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
-      "reg": null,
+      "reg": "N453WN",
       "sched_utc": "2027-01-01T01:29:00+00:00"
-    },
-    "SWA1940|2026-12-31|A": {
-      "alerted_reg": null,
-      "first_seen": "2026-12-31T01:51:57+00:00",
-      "had_reg_at_first_sight": false,
-      "livery": null,
-      "reg": null,
-      "sched_utc": "2026-12-31T13:14:00+00:00"
     },
     "SWA1941|2026-12-31|A": {
       "alerted_reg": null,
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": true,
       "livery": null,
-      "reg": "N8978G",
+      "reg": "N8937Q",
       "sched_utc": "2027-01-01T01:25:00+00:00"
     },
     "SWA1954|2026-12-31|A": {
@@ -825,12 +769,12 @@
       "sched_utc": "2026-12-31T22:00:00+00:00"
     },
     "SWA2024|2026-12-31|A": {
-      "alerted_reg": null,
+      "alerted_reg": "N8660A",
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
-      "livery": null,
-      "reg": null,
-      "sched_utc": "2026-12-31T23:42:00+00:00"
+      "livery": "Lone Star One",
+      "reg": "N8660A",
+      "sched_utc": "2027-01-01T00:15:00+00:00"
     },
     "SWA2098|2026-12-31|D": {
       "alerted_reg": null,
@@ -853,8 +797,8 @@
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
-      "reg": null,
-      "sched_utc": "2026-12-31T22:30:00+00:00"
+      "reg": "N8887Q",
+      "sched_utc": "2026-12-31T22:33:00+00:00"
     },
     "SWA2132|2026-12-31|A": {
       "alerted_reg": null,
@@ -869,7 +813,7 @@
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
-      "reg": null,
+      "reg": "N8853Q",
       "sched_utc": "2027-01-01T00:29:00+00:00"
     },
     "SWA2174|2026-12-31|A": {
@@ -885,7 +829,7 @@
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
-      "reg": null,
+      "reg": "N8956Q",
       "sched_utc": "2027-01-01T01:29:00+00:00"
     },
     "SWA2229|2026-12-31|D": {
@@ -895,14 +839,6 @@
       "livery": null,
       "reg": null,
       "sched_utc": "2027-01-01T02:20:00+00:00"
-    },
-    "SWA2265|2026-12-31|A": {
-      "alerted_reg": null,
-      "first_seen": "2026-12-31T01:51:57+00:00",
-      "had_reg_at_first_sight": false,
-      "livery": null,
-      "reg": null,
-      "sched_utc": "2026-12-31T13:20:00+00:00"
     },
     "SWA2339|2026-12-31|A": {
       "alerted_reg": null,
@@ -965,7 +901,7 @@
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
-      "reg": null,
+      "reg": "N925WN",
       "sched_utc": "2027-01-01T01:14:00+00:00"
     },
     "SWA2581|2026-12-31|D": {
@@ -981,8 +917,8 @@
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
-      "reg": null,
-      "sched_utc": "2027-01-01T01:07:00+00:00"
+      "reg": "N8544Z",
+      "sched_utc": "2027-01-01T01:29:00+00:00"
     },
     "SWA2584|2026-12-31|A": {
       "alerted_reg": null,
@@ -990,14 +926,14 @@
       "had_reg_at_first_sight": false,
       "livery": null,
       "reg": null,
-      "sched_utc": "2027-01-01T03:59:00+00:00"
+      "sched_utc": "2027-01-01T04:22:00+00:00"
     },
     "SWA2585|2026-12-31|D": {
       "alerted_reg": null,
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
-      "reg": null,
+      "reg": "N8673F",
       "sched_utc": "2027-01-01T00:10:00+00:00"
     },
     "SWA2630|2026-12-31|D": {
@@ -1005,7 +941,7 @@
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
-      "reg": null,
+      "reg": "N1809U",
       "sched_utc": "2027-01-01T00:15:00+00:00"
     },
     "SWA2655|2026-12-31|D": {
@@ -1016,21 +952,13 @@
       "reg": null,
       "sched_utc": "2027-01-01T02:25:00+00:00"
     },
-    "SWA2706|2026-12-31|D": {
-      "alerted_reg": null,
-      "first_seen": "2026-12-31T01:51:57+00:00",
-      "had_reg_at_first_sight": true,
-      "livery": null,
-      "reg": "N8985Q",
-      "sched_utc": "2026-12-31T11:30:00+00:00"
-    },
     "SWA2715|2026-12-31|A": {
       "alerted_reg": null,
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
-      "reg": null,
-      "sched_utc": "2026-12-31T23:20:00+00:00"
+      "reg": "N901WN",
+      "sched_utc": "2026-12-31T22:55:00+00:00"
     },
     "SWA2737|2026-12-31|A": {
       "alerted_reg": null,
@@ -1069,8 +997,16 @@
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
-      "reg": null,
-      "sched_utc": "2027-01-01T01:25:00+00:00"
+      "reg": "N8905Q",
+      "sched_utc": "2027-01-01T01:18:00+00:00"
+    },
+    "SWA2875|2026-12-31|A": {
+      "alerted_reg": null,
+      "first_seen": "2026-12-31T22:35:43+00:00",
+      "had_reg_at_first_sight": true,
+      "livery": null,
+      "reg": "N8836Q",
+      "sched_utc": "2027-01-01T04:30:00+00:00"
     },
     "SWA287|2026-12-31|D": {
       "alerted_reg": null,
@@ -1085,8 +1021,8 @@
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
-      "reg": null,
-      "sched_utc": "2026-12-31T23:37:00+00:00"
+      "reg": "N967WN",
+      "sched_utc": "2026-12-31T23:41:00+00:00"
     },
     "SWA2989|2026-12-31|A": {
       "alerted_reg": null,
@@ -1094,7 +1030,7 @@
       "had_reg_at_first_sight": true,
       "livery": null,
       "reg": "N8580Z",
-      "sched_utc": "2026-12-31T22:41:00+00:00"
+      "sched_utc": "2026-12-31T23:34:00+00:00"
     },
     "SWA2999|2026-12-31|D": {
       "alerted_reg": null,
@@ -1117,8 +1053,8 @@
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
-      "reg": null,
-      "sched_utc": "2027-01-01T01:10:00+00:00"
+      "reg": "N8647A",
+      "sched_utc": "2027-01-01T01:08:00+00:00"
     },
     "SWA3091|2026-12-31|D": {
       "alerted_reg": null,
@@ -1133,7 +1069,7 @@
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
-      "reg": null,
+      "reg": "N8649A",
       "sched_utc": "2026-12-31T22:39:00+00:00"
     },
     "SWA3155|2026-12-31|D": {
@@ -1149,8 +1085,8 @@
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
-      "reg": null,
-      "sched_utc": "2027-01-01T01:30:00+00:00"
+      "reg": "N8966S",
+      "sched_utc": "2027-01-01T01:52:00+00:00"
     },
     "SWA32|2026-12-31|D": {
       "alerted_reg": null,
@@ -1167,14 +1103,6 @@
       "livery": null,
       "reg": "N9020R",
       "sched_utc": "2026-12-31T18:54:00+00:00"
-    },
-    "SWA3375|2026-12-31|A": {
-      "alerted_reg": null,
-      "first_seen": "2026-12-31T01:51:57+00:00",
-      "had_reg_at_first_sight": false,
-      "livery": null,
-      "reg": null,
-      "sched_utc": "2026-12-31T13:06:00+00:00"
     },
     "SWA3406|2026-12-31|D": {
       "alerted_reg": null,
@@ -1213,16 +1141,8 @@
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
-      "reg": null,
-      "sched_utc": "2027-01-01T02:07:00+00:00"
-    },
-    "SWA3622|2026-12-31|A": {
-      "alerted_reg": null,
-      "first_seen": "2026-12-31T01:51:57+00:00",
-      "had_reg_at_first_sight": false,
-      "livery": null,
-      "reg": null,
-      "sched_utc": "2026-12-31T13:02:00+00:00"
+      "reg": "N8961K",
+      "sched_utc": "2027-01-01T02:25:00+00:00"
     },
     "SWA3667|2026-12-31|D": {
       "alerted_reg": null,
@@ -1253,24 +1173,32 @@
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
-      "reg": null,
-      "sched_utc": "2026-12-31T23:16:00+00:00"
+      "reg": "N9024K",
+      "sched_utc": "2027-01-01T00:10:00+00:00"
     },
     "SWA380|2026-12-31|A": {
       "alerted_reg": null,
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
+      "reg": "N8673F",
+      "sched_utc": "2026-12-31T23:27:00+00:00"
+    },
+    "SWA3909|2026-12-31|A": {
+      "alerted_reg": null,
+      "first_seen": "2026-12-31T22:35:43+00:00",
+      "had_reg_at_first_sight": false,
+      "livery": null,
       "reg": null,
-      "sched_utc": "2026-12-31T23:22:00+00:00"
+      "sched_utc": "2027-01-01T04:54:00+00:00"
     },
     "SWA395|2026-12-31|A": {
       "alerted_reg": null,
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
-      "reg": null,
-      "sched_utc": "2027-01-01T00:35:00+00:00"
+      "reg": "N8949Q",
+      "sched_utc": "2027-01-01T00:09:00+00:00"
     },
     "SWA4061|2026-12-31|A": {
       "alerted_reg": null,
@@ -1278,7 +1206,7 @@
       "had_reg_at_first_sight": true,
       "livery": null,
       "reg": "N8652B",
-      "sched_utc": "2026-12-31T23:21:00+00:00"
+      "sched_utc": "2026-12-31T23:22:00+00:00"
     },
     "SWA4114|2026-12-31|D": {
       "alerted_reg": null,
@@ -1288,14 +1216,6 @@
       "reg": null,
       "sched_utc": "2027-01-01T00:15:00+00:00"
     },
-    "SWA4124|2026-12-31|D": {
-      "alerted_reg": null,
-      "first_seen": "2026-12-31T01:51:57+00:00",
-      "had_reg_at_first_sight": false,
-      "livery": null,
-      "reg": null,
-      "sched_utc": "2026-12-31T12:35:00+00:00"
-    },
     "SWA4132|2026-12-31|D": {
       "alerted_reg": null,
       "first_seen": "2026-12-31T16:59:34+00:00",
@@ -1303,14 +1223,6 @@
       "livery": null,
       "reg": null,
       "sched_utc": "2026-12-31T22:15:00+00:00"
-    },
-    "SWA4140|2026-12-31|D": {
-      "alerted_reg": null,
-      "first_seen": "2026-12-31T01:51:57+00:00",
-      "had_reg_at_first_sight": false,
-      "livery": null,
-      "reg": null,
-      "sched_utc": "2026-12-31T12:30:00+00:00"
     },
     "SWA4145|2026-12-31|D": {
       "alerted_reg": null,
@@ -1328,14 +1240,6 @@
       "reg": null,
       "sched_utc": "2026-12-31T20:20:00+00:00"
     },
-    "SWA4156|2026-12-31|D": {
-      "alerted_reg": null,
-      "first_seen": "2026-12-31T01:51:57+00:00",
-      "had_reg_at_first_sight": true,
-      "livery": null,
-      "reg": "N8532S",
-      "sched_utc": "2026-12-31T11:05:00+00:00"
-    },
     "SWA4161|2026-12-31|D": {
       "alerted_reg": null,
       "first_seen": "2026-12-31T16:59:34+00:00",
@@ -1343,22 +1247,6 @@
       "livery": null,
       "reg": "N8321D",
       "sched_utc": "2026-12-31T17:50:00+00:00"
-    },
-    "SWA4167|2026-12-31|D": {
-      "alerted_reg": null,
-      "first_seen": "2026-12-31T01:51:57+00:00",
-      "had_reg_at_first_sight": false,
-      "livery": null,
-      "reg": null,
-      "sched_utc": "2026-12-31T13:05:00+00:00"
-    },
-    "SWA4173|2026-12-31|D": {
-      "alerted_reg": null,
-      "first_seen": "2026-12-31T01:51:57+00:00",
-      "had_reg_at_first_sight": false,
-      "livery": null,
-      "reg": null,
-      "sched_utc": "2026-12-31T12:20:00+00:00"
     },
     "SWA4188|2026-12-31|D": {
       "alerted_reg": null,
@@ -1373,16 +1261,8 @@
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
-      "reg": null,
+      "reg": "N7704B",
       "sched_utc": "2027-01-01T00:20:00+00:00"
-    },
-    "SWA4203|2026-12-31|D": {
-      "alerted_reg": null,
-      "first_seen": "2026-12-31T01:51:57+00:00",
-      "had_reg_at_first_sight": false,
-      "livery": null,
-      "reg": null,
-      "sched_utc": "2026-12-31T13:15:00+00:00"
     },
     "SWA4206|2026-12-31|D": {
       "alerted_reg": null,
@@ -1391,14 +1271,6 @@
       "livery": null,
       "reg": null,
       "sched_utc": "2027-01-01T00:55:00+00:00"
-    },
-    "SWA4283|2026-12-31|A": {
-      "alerted_reg": null,
-      "first_seen": "2026-12-31T01:51:57+00:00",
-      "had_reg_at_first_sight": false,
-      "livery": null,
-      "reg": null,
-      "sched_utc": "2026-12-31T13:16:00+00:00"
     },
     "SWA4372|2026-12-31|D": {
       "alerted_reg": null,
@@ -1409,12 +1281,12 @@
       "sched_utc": "2026-12-31T18:40:00+00:00"
     },
     "SWA438|2026-12-31|A": {
-      "alerted_reg": null,
+      "alerted_reg": "N9019R",
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
-      "livery": null,
-      "reg": null,
-      "sched_utc": "2026-12-31T23:14:00+00:00"
+      "livery": "Florida One",
+      "reg": "N9019R",
+      "sched_utc": "2026-12-31T23:35:00+00:00"
     },
     "SWA4431|2026-12-31|D": {
       "alerted_reg": null,
@@ -1429,7 +1301,7 @@
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
-      "reg": null,
+      "reg": "N8652B",
       "sched_utc": "2027-01-01T00:10:00+00:00"
     },
     "SWA4563|2026-12-31|A": {
@@ -1437,23 +1309,23 @@
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
-      "reg": null,
-      "sched_utc": "2026-12-31T23:55:00+00:00"
+      "reg": "N8862Q",
+      "sched_utc": "2026-12-31T23:41:00+00:00"
     },
     "SWA4711|2026-12-31|A": {
       "alerted_reg": null,
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": true,
       "livery": null,
-      "reg": "N8741L",
-      "sched_utc": "2026-12-31T23:19:00+00:00"
+      "reg": "N9004H",
+      "sched_utc": "2027-01-01T00:10:00+00:00"
     },
     "SWA4711|2026-12-31|D": {
       "alerted_reg": null,
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
-      "reg": null,
+      "reg": "N9004H",
       "sched_utc": "2027-01-01T00:20:00+00:00"
     },
     "SWA4712|2026-12-31|D": {
@@ -1501,16 +1373,16 @@
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": true,
       "livery": null,
-      "reg": "N8885Q",
+      "reg": "N907WN",
       "sched_utc": "2027-01-01T00:15:00+00:00"
     },
     "SWA4810|2026-12-31|D": {
-      "alerted_reg": null,
+      "alerted_reg": "N9019R",
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": true,
-      "livery": null,
-      "reg": "N9006L",
-      "sched_utc": "2027-01-01T00:10:00+00:00"
+      "livery": "Florida One",
+      "reg": "N9019R",
+      "sched_utc": "2027-01-01T00:19:00+00:00"
     },
     "SWA4850|2026-12-31|D": {
       "alerted_reg": null,
@@ -1557,8 +1429,8 @@
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
-      "reg": null,
-      "sched_utc": "2027-01-01T01:15:00+00:00"
+      "reg": "N8791D",
+      "sched_utc": "2027-01-01T00:38:00+00:00"
     },
     "SWA4960|2026-12-31|D": {
       "alerted_reg": null,
@@ -1589,16 +1461,8 @@
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
-      "reg": null,
+      "reg": "N289CT",
       "sched_utc": "2027-01-01T00:49:00+00:00"
-    },
-    "SWA679|2026-12-31|D": {
-      "alerted_reg": null,
-      "first_seen": "2026-12-31T01:51:57+00:00",
-      "had_reg_at_first_sight": true,
-      "livery": null,
-      "reg": "N8651A",
-      "sched_utc": "2026-12-31T11:55:00+00:00"
     },
     "SWA709|2026-12-31|D": {
       "alerted_reg": null,
@@ -1613,8 +1477,8 @@
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
-      "reg": null,
-      "sched_utc": "2026-12-31T22:40:00+00:00"
+      "reg": "N9043D",
+      "sched_utc": "2026-12-31T22:50:00+00:00"
     },
     "SWA736|2026-12-31|A": {
       "alerted_reg": null,
@@ -1637,24 +1501,16 @@
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
-      "reg": null,
-      "sched_utc": "2026-12-31T23:30:00+00:00"
-    },
-    "SWA888|2026-12-31|D": {
-      "alerted_reg": null,
-      "first_seen": "2026-12-31T01:51:57+00:00",
-      "had_reg_at_first_sight": false,
-      "livery": null,
-      "reg": null,
-      "sched_utc": "2026-12-31T12:30:00+00:00"
+      "reg": "N8889Q",
+      "sched_utc": "2027-01-01T00:54:00+00:00"
     },
     "SWA889|2026-12-31|D": {
       "alerted_reg": null,
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": true,
       "livery": null,
-      "reg": "N8835Q",
-      "sched_utc": "2026-12-31T23:30:00+00:00"
+      "reg": "N9043D",
+      "sched_utc": "2026-12-31T23:31:00+00:00"
     },
     "SWA958|2026-12-31|A": {
       "alerted_reg": null,
@@ -1672,14 +1528,6 @@
       "reg": null,
       "sched_utc": "2027-01-01T04:25:00+00:00"
     },
-    "UAL1371|2026-12-31|D": {
-      "alerted_reg": null,
-      "first_seen": "2026-12-31T01:51:57+00:00",
-      "had_reg_at_first_sight": false,
-      "livery": null,
-      "reg": null,
-      "sched_utc": "2026-12-31T12:15:00+00:00"
-    },
     "UAL1422|2026-12-31|A": {
       "alerted_reg": null,
       "first_seen": "2026-12-31T16:59:34+00:00",
@@ -1688,13 +1536,13 @@
       "reg": null,
       "sched_utc": "2027-01-01T03:10:00+00:00"
     },
-    "UAL1669|2026-12-31|D": {
+    "UAL2799|2026-12-31|A": {
       "alerted_reg": null,
-      "first_seen": "2026-12-31T01:51:57+00:00",
+      "first_seen": "2026-12-31T22:35:43+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
       "reg": null,
-      "sched_utc": "2026-12-31T12:04:00+00:00"
+      "sched_utc": "2027-01-01T04:53:00+00:00"
     },
     "UAL3495|2026-12-31|D": {
       "alerted_reg": null,
@@ -1749,8 +1597,8 @@
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
-      "reg": null,
-      "sched_utc": "2026-12-31T23:02:00+00:00"
+      "reg": "N507GJ",
+      "sched_utc": "2026-12-31T23:42:00+00:00"
     },
     "UAL4425|2026-12-31|A": {
       "alerted_reg": null,
@@ -1773,24 +1621,16 @@
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
-      "reg": null,
-      "sched_utc": "2027-01-01T00:56:00+00:00"
+      "reg": "N509GJ",
+      "sched_utc": "2027-01-01T02:42:00+00:00"
     },
-    "UAL4439|2026-12-31|D": {
+    "UAL444|2026-12-31|A": {
       "alerted_reg": null,
-      "first_seen": "2026-12-31T01:51:57+00:00",
+      "first_seen": "2026-12-31T22:35:43+00:00",
       "had_reg_at_first_sight": true,
       "livery": null,
-      "reg": "N545GJ",
-      "sched_utc": "2026-12-31T11:05:00+00:00"
-    },
-    "UAL4447|2026-12-31|D": {
-      "alerted_reg": null,
-      "first_seen": "2026-12-31T01:51:57+00:00",
-      "had_reg_at_first_sight": false,
-      "livery": null,
-      "reg": null,
-      "sched_utc": "2026-12-31T13:18:00+00:00"
+      "reg": "N17437",
+      "sched_utc": "2027-01-01T00:37:00+00:00"
     },
     "UAL4463|2026-12-31|D": {
       "alerted_reg": null,
@@ -1805,15 +1645,15 @@
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
-      "reg": null,
-      "sched_utc": "2027-01-01T00:12:00+00:00"
+      "reg": "N562GJ",
+      "sched_utc": "2027-01-01T00:21:00+00:00"
     },
     "UAL4527|2026-12-31|A": {
       "alerted_reg": null,
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
-      "reg": null,
+      "reg": "N587GJ",
       "sched_utc": "2027-01-01T01:29:00+00:00"
     },
     "UAL4533|2026-12-31|D": {
@@ -1840,13 +1680,21 @@
       "reg": null,
       "sched_utc": "2026-12-31T19:13:00+00:00"
     },
+    "UAL4576|2026-12-31|A": {
+      "alerted_reg": null,
+      "first_seen": "2026-12-31T22:35:43+00:00",
+      "had_reg_at_first_sight": false,
+      "livery": null,
+      "reg": null,
+      "sched_utc": "2027-01-01T05:32:00+00:00"
+    },
     "UAL4597|2026-12-31|D": {
       "alerted_reg": null,
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": true,
       "livery": null,
-      "reg": "N549GJ",
-      "sched_utc": "2026-12-31T23:08:00+00:00"
+      "reg": "N507GJ",
+      "sched_utc": "2026-12-31T23:11:00+00:00"
     },
     "UAL4616|2026-12-31|D": {
       "alerted_reg": null,
@@ -1872,22 +1720,6 @@
       "reg": "N109SY",
       "sched_utc": "2026-12-31T19:03:00+00:00"
     },
-    "UAL5536|2026-12-31|D": {
-      "alerted_reg": null,
-      "first_seen": "2026-12-31T01:51:57+00:00",
-      "had_reg_at_first_sight": false,
-      "livery": null,
-      "reg": null,
-      "sched_utc": "2026-12-31T12:11:00+00:00"
-    },
-    "UAL5750|2026-12-31|A": {
-      "alerted_reg": null,
-      "first_seen": "2026-12-31T01:51:57+00:00",
-      "had_reg_at_first_sight": false,
-      "livery": null,
-      "reg": null,
-      "sched_utc": "2026-12-31T12:00:00+00:00"
-    },
     "UAL5939|2026-12-31|D": {
       "alerted_reg": null,
       "first_seen": "2026-12-31T16:59:34+00:00",
@@ -1901,7 +1733,7 @@
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
-      "reg": null,
+      "reg": "N607UX",
       "sched_utc": "2026-12-31T23:07:00+00:00"
     },
     "UAL6046|2026-12-31|A": {
@@ -1909,16 +1741,16 @@
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
-      "reg": null,
-      "sched_utc": "2026-12-31T22:21:00+00:00"
+      "reg": "N607UX",
+      "sched_utc": "2026-12-31T22:49:00+00:00"
     },
     "UAL6160|2026-12-31|A": {
       "alerted_reg": null,
       "first_seen": "2026-12-31T16:59:34+00:00",
       "had_reg_at_first_sight": false,
       "livery": null,
-      "reg": null,
-      "sched_utc": "2026-12-31T22:39:00+00:00"
+      "reg": "N85320",
+      "sched_utc": "2026-12-31T22:40:00+00:00"
     }
   },
   "keepalive": "2026-12-31T01:51:57+00:00",
